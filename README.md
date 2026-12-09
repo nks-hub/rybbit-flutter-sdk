@@ -45,7 +45,7 @@ Dependencies: [http](https://pub.dev/packages/http) | [device_info_plus](https:/
 
 ```yaml
 dependencies:
-  rybbit_flutter_sdk: ^0.3.0
+  rybbit_flutter_sdk: ^0.4.1
 ```
 
 ### From Git
