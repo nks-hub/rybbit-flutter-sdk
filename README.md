@@ -157,6 +157,8 @@ Contributions are welcome! For major changes, please open an issue first.
 - 📧 **Email:** dev@nks-hub.cz
 - 🐛 **Bug reports:** [GitHub Issues](https://github.com/nks-hub/rybbit-flutter-sdk/issues)
 
+[![GitHub stars](https://img.shields.io/github/stars/nks-hub/rybbit-flutter-sdk?style=social)](https://github.com/nks-hub/rybbit-flutter-sdk/stargazers)
+
 ## License
 
 GNU General Public License v3.0 — see [LICENSE](LICENSE) for details.
